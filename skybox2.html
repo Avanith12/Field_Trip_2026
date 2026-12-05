@@ -64,7 +64,7 @@
         video.play();
 
         texture = new THREE.VideoTexture( video );
-
+        texture.colorSpace = THREE.SRGBColorSpace;
         var material = new THREE.MeshBasicMaterial({  map:texture, side: THREE.BackSide });
 
         sphere = new THREE.Mesh( geometry, material );
@@ -98,7 +98,7 @@
   <body>
 
 <video id="video" loop crossOrigin="anonymous" webkit-playsinline style="display:none">
-  <source src="Turn.mp4" type='video/mp4'>
+  <source src="run2.mp4" type='video/mp4'>
 </video>
 
     <div id='clicker' style='width:100%;height:100%'>

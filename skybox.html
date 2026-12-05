@@ -53,7 +53,7 @@
 
         // TODO: load 360 image as skybox
         const loader = new THREE.TextureLoader();
-        const texture = loader.load('panorama3.jpg');
+        const texture = loader.load('panorama.jpg');
         texture.mapping = THREE.EquirectangularReflectionMapping;
         texture.colorSpace = THREE.SRGBColorSpace;
         scene.background = texture;
